@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Sindi App</string>
+    <string name="voice_command_home">
+        Selamat datang di aplikasi SINDI! Saat ini, Anda berada di Beranda.
+        Interaksi yang anda bisa lakukan yaitu Terjemah Suara, Kamus Isyarat, Komunitas, Profil, atau Pesan.
+        Silakan pilih fitur yang ingin Anda gunakan
+    </string>
+    <string name="voice_command_community">
+        Anda sekarang berada di Komunitas. Di sini, Anda dapat membaca postingan teman atau mengunggah postingan baru.
+        Untuk membaca postingan, katakan Baca postingan. Untuk mengunggah postingan, geser layar dari kanan ke kiri.
+        Silakan pilih aksi yang Anda inginkan
+    </string>
+    <string name="voice_command_create_post">
+        1. Anda berada di halaman Tulis Postingan
+        2. Tahan jari pada layar untuk mengetik
+        3. Ketuk layar dua kali untuk membaca pesan yang sudah ditulis
+        4. usap layar dari kiri ke kanan untuk kembali
+    </string>
+    <string name="voice_command_post">
+        Anda berada di fitur Unggah Postingan. Untuk membuat postingan, tekan dan tahan layar untuk mulai merekam suara Anda.
+        Setelah selesai, usap layar ke kanan untuk mengirim postingan.
+        Jika Anda ingin merekam ulang, tekan dan tahan layar lagi. Silakan mulai merekam ketika siap.
+    </string>
+</resources>
